@@ -1,0 +1,53 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/lobby/toolkit/lobby.uss?fileID=7433441132597879392&amp;guid=e927e0510436926ce9e95e5b9f92dfee&amp;type=3#lobby"/>
+    <ui:VisualElement name="background" class="background"/>
+    <ui:VisualElement name="background-image" class="background-image" style="flex-grow: 1;"/>
+    <ui:VisualElement name="layout" class="layout">
+        <ui:VisualElement name="sign-in-form-container" class="form-container sign-in-form-container" style="flex-grow: 1; position: absolute; display: none;">
+            <ui:Label text="Sign In" name="title" class="title"/>
+            <ui:Label text="Please enter your email and password" name="message" class="title message" style="display: flex;"/>
+            <Kamgam.UIToolkitGlow.Shadow blur-width="50" inner-color="rgba(0, 0, 0, 0.06)" style="height: 70%; position: absolute; width: 100%;"/>
+            <ui:VisualElement name="form" class="form" style="flex-grow: 1;">
+                <ui:Label text="Please enter your email and password" name="label" class="label" style="display: none;"/>
+                <ui:TextField label="" placeholder-text="Email" name="email-input"/>
+                <ui:TextField label="" placeholder-text="Password" name="password-input" password="true"/>
+                <ui:Toggle label="Remember my email next time" name="save-email-toggle" enabled="true" class="toggle" style="display: none;"/>
+                <ui:Button text="SIGN IN" name="sign-in-button" class="button unity-button button-filled"/>
+                <ui:Button text="CREATE ACCOUNT" name="sign-up-button" class="button"/>
+                <ui:Button text="I FORGOT MY PASSWORD" name="forgot-password-button" class="button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="sign-up-form-container" class="form-container sign-up-form-container" style="display: none;">
+            <ui:Label text="Sign Up" name="title" class="title"/>
+            <ui:Label text="Please enter a valid email address" name="message" class="title message"/>
+            <Kamgam.UIToolkitGlow.Shadow blur-width="50" inner-color="rgba(0, 0, 0, 0.06)" name="shadow" style="height: 70%; position: absolute; width: 100%;"/>
+            <ui:VisualElement name="form" class="form" style="flex-grow: 1;">
+                <ui:Label text="Please enter your email and password" name="label" class="label" style="display: none;"/>
+                <ui:TextField label="" placeholder-text="Email" name="email-input"/>
+                <ui:TextField label="" placeholder-text="Password" name="password-input-1" password="true"/>
+                <ui:TextField label="" placeholder-text="Password again" name="password-input-2" password="true"/>
+                <ui:Toggle label="Remember my email next time" name="save-email-toggle" enabled="true" class="toggle" style="display: none;"/>
+                <ui:Button text="CONFIRM" name="confirm-button" class="button unity-button button-filled"/>
+                <ui:Button text="CANCEL" name="cancel-button" class="button"/>
+            </ui:VisualElement>
+            <ui:Button text="Click here to read our &lt;b&gt;Privacy Policy&lt;/b&gt;" name="privacy-policy-button" class="link-button"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="forgot-password-container" class="form-container sign-up-form-container forgot-password-form-container" style="display: flex; position: absolute;">
+            <ui:Label text="Password Recovery" name="title" class="title"/>
+            <ui:Label text="To reset your password, please enter the code sent to your email" name="message" class="title message"/>
+            <Kamgam.UIToolkitGlow.Shadow blur-width="50" inner-color="rgba(0, 0, 0, 0.06)" name="shadow" style="height: 75%; position: absolute; width: 100%;"/>
+            <ui:VisualElement name="form" class="form" style="flex-grow: 1;">
+                <ui:Label text="Please enter your email and password" name="label" class="label" style="display: none;"/>
+                <ui:TextField label="" placeholder-text="Email" name="email-input"/>
+                <ui:Button text="SEND CODE TO MY EMAIL" name="send-code-button" class="button"/>
+                <ui:TextField label="" placeholder-text="Code from email" name="code-button" password="false"/>
+                <ui:TextField label="" placeholder-text="New password" name="password-input-1" password="true"/>
+                <ui:TextField label="" placeholder-text="New password again" name="password-input-2" password="true"/>
+                <ui:Toggle label="Remember my email next time" name="save-email-toggle" enabled="true" class="toggle" style="display: none;"/>
+                <ui:Button text="CONFIRM" name="confirm-button" class="button unity-button button-filled"/>
+                <ui:Button text="CANCEL" name="cancel-button" class="button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label text="© 2026 Netkicks. All Rights Reserved. Version: 1.0.0 Alpha. Visit netkicks.io for more information." name="logo"/>
+    </ui:VisualElement>
+</ui:UXML>
